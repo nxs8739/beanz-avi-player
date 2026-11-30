@@ -3025,3 +3025,9 @@ Public License instead of this License.  But first, please read
 
 MIT applies only to original project material. Preserve upstream notices. This document is intended to accompany the DOL and ELF as distribution documentation. Keep existing source-file notices intact; a separate copy of this document should be available with binary releases, including third-party catalog distributions. Package versions are based on the developer’s reported installed environment; exact historical binary linkage and upstream copyright provenance are not certified.
 
+
+## GameCube artwork and trademarks
+
+The included artwork depicts a Nintendo GameCube console/controller and contains Nintendo-related names and marks. These elements are not offered under the MIT grant for the original application code. All applicable third-party rights remain with their respective holders. This is an unofficial homebrew project; it is not affiliated with or endorsed by Nintendo.
+
+No commercial copyrighted AVI video files are included in this repository or its release archive.
