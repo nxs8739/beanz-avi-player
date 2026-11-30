@@ -3030,4 +3030,16 @@ MIT applies only to original project material. Preserve upstream notices. This d
 
 The included artwork depicts a Nintendo GameCube console/controller and contains Nintendo-related names and marks. These elements are not offered under the MIT grant for the original application code. All applicable third-party rights remain with their respective holders. This is an unofficial homebrew project; it is not affiliated with or endorsed by Nintendo.
 
-No commercial copyrighted AVI video files are included in this repository or its release archive.
+## Sample AVI footage
+
+The separately distributed sample AVI contains publicly available footage from NASA's Goddard Space Flight Center and is provided solely for playback testing.
+
+The original NASA footage is not covered by this project's MIT license. Its use remains subject to NASA's applicable media usage guidelines. No endorsement by NASA is implied.
+
+**Original footage credit:** NASA's Goddard Space Flight Center.
+
+[Original NASA footage](https://svs.gsfc.nasa.gov/12825)
+
+[NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+No commercial movie or television content is included in this repository or its release assets.
